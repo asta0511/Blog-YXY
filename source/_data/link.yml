@@ -1,0 +1,247 @@
+- class_name: 框架
+  flink_style: flexcard
+  hundredSuffix: ""
+  link_list:
+    - name: Hexo
+      link: https://hexo.io/zh-tw/
+      avatar: https://d33wubrfki0l68.cloudfront.net/6657ba50e702d84afb32fe846bed54fba1a77add/827ae/logo.svg
+      descr: 快速、简单且强大的网站框架
+
+- class_name: 推荐博客
+  flink_style: telescopic
+  hundredSuffix: ""
+  link_list:
+    - name: 安知鱼
+      link: https://blog.anheyu.com/
+      avatar: https://npm.elemecdn.com/anzhiyu-blog-static@1.0.4/img/avatar.jpg
+      descr: 生活明朗，万物可爱
+      siteshot: https://npm.elemecdn.com/anzhiyu-theme-static@1.1.6/img/blog.anheyu.com.jpg
+      color: vip
+      tag: 技术
+    - name: 阳小楊
+      link: https://blog.yxyang.top
+      avatar: https://pic.imgdb.cn/item/6618d60668eb9357132d6d10.jpg
+      descr: '无人了解你的灵魂．'
+      siteshot: https://image.thum.io/get/width/400/crop/800/allowJPG/wait/20/anheyu.com/https://blog.yxyang.top/
+      color: vip
+      tag: 知识分享
+
+- class_name: 小伙伴
+  class_desc: 那些人，那些事
+  flink_style: anzhiyu
+  hundredSuffix: ""
+  link_list:
+    - name: 小孙同学
+      link: https://blog.sunguoqi.com
+      avatar: https://blog.sunguoqi.com/images/avatar.jpg
+      descr: 路虽远行则将至，事随难做则必成！
+
+    
+    - name: 神经蛙
+      link: https://hexo.sjava.cn/
+      avatar: https://hexo.sjava.cn/img/pic.png
+      descr: 种一棵树最好的时间是十年前，其次是现在。
+      siteshot: https://hexo.sjava.cn/img/sjw.png
+ 
+
+    - name: 寒烟志
+      link: https://yanyuplus.cn
+      avatar: https://www.qiaoxiao.top/static/avater/avater.jpg
+      descr: 就算日落，也有一万种色彩
+      siteshot: https://www.qiaoxiao.top/static/images/shot.png
+
+    
+    - name: 呆鱼
+      link: https://daiyu.fun/
+      avatar: https://daiyu.fun/img/avatar.png
+      descr: Hello World！
+      screenshot: https://daiyu.fun/img/screenshot.png
+
+
+    - name: 灼灼某人
+      link: https://blog.zzmr.club/
+      avatar: https://s2.loli.net/2022/09/02/6rUxGoewvp5hNlB.jpg
+      descr: 桃之夭夭,灼灼其华
+      siteshot: https://img01.zzmr.club/img/拾光_拾光_1012.jpg
+    
+    - name: 小染笔记
+      link: https://xrr.org.cn/
+      avatar: https://cdn.xrr.org.cn/img/tx.png
+      descr: 不必借光而行，你我皆是星辰
+      siteshot: https://cdn.xrr.org.cn/img/tx.png
+  
+    - name: Qing
+      link: https://blog.wuyuxi.cn/
+      avatar: https://s3.qjqq.cn/37/655887614c2ce.webp!color
+      descr: 保持善良与温柔，追求上进与美好。
+      siteshot: https://s3.qjqq.cn/37/6555b8e007d48.webp!color
+
+    - name: 芈亓的Blog
+      link: https://lx95.top/
+      avatar: https://lx95.top/logo
+      descr: 这是一个非常牛逼的博客
+
+    - name: 小赵の破宅
+      link: https://blog.zhaoziyi.site
+      avatar: https://blog.zhaoziyi.site/images/avatar.jpg
+      descr: 生数理化生一塌糊涂的理科生，对兴趣情有独钟的追寻！
+      siteshot: https://s1.ax1x.com/2023/07/21/pCHL8zj.png
+
+    - name: 糖丸
+      link: tany.top
+      avatar: https://pic.tany.top/imgs/Header.jpg
+      descr: 及时当勉，岁月不待 
+
+    - name: Calyee
+      link: https://blog.calyee.top/
+      avatar: https://blog.calyee.top/img/avatar.jpg
+      descr: 追求充实，分享快乐
+      siteshot: https://blog.calyee.top/img/siteshot.png       
+     
+    - name: 任平生
+      link: https://buuu.cn/
+      avatar: https://buuu.cn/favicon.jpg
+      descr: 竹杖芒鞋轻胜马 谁怕? 一蓑烟雨任平生
+      siteshot: https://buuu.cn/siteshot.jpg  
+
+    - name: Echo 的小窝
+      link: https://www.liveout.cn/
+      avatar: h https://yy.liveout.cn/photo/photo2.jpg
+      descr: 漂泊于互联网中的小窝
+
+    - name: W4J1e's blog
+      avatar: https://hin.cool/favicon.ico
+      link: https://hin.cool
+      screenshot: https://bu.dusays.com/2021/11/05/3d555ea202c3f.jpg
+      descr: 总是偏爱不务正业
+
+    - name: 咕咕云梦泽
+      link: https://blog.pai233.top/
+      descr: Write Down My Life.
+      avatar: https://blog.pai233.top/img/avatar.jpg
+
+    - name: itsNeko
+      link: https://dyfa.top
+      descr: 有源源就有我！
+      avatar: https://dyfa.top/usr/themes/Nabo-theme-typecho-main/image/logo.jpg
+
+    - name: 轻笑Chuckle
+      link: https://www.qcqx.cn
+      avatar: https://www.qcqx.cn/head.webp
+      descr: 漫天倾尘,风中轻笑
+      siteshot: https://www.qcqx.cn/qcqx.webp
+
+    - name: XiaoZhang’s Blog
+      link: https://zhang_shaolong.gitee.io
+      avatar: https://zhang_shaolong.gitee.io/img/avatar.jpeg
+      descr: 理想主义的少年永远不会被现实招安。
+      siteshot: https://zhang_shaolong.gitee.io/img/Snipaste.png
+
+    - name: Eurkon
+      link: https://blog.eurkon.com
+      avatar: https://blog.eurkon.com/images/user/avatar.jpg
+      descr: 及时当勉励，岁月不待人。
+
+    - name: Gallifrey's Blog
+      link: https://gallifrey.asia
+      avatar: https://gallifrey.asia/images/shizi.png
+      descr: 我的技术归档，我的生活，我的梦
+
+    - name: Lanbinの知识库
+      link: https://lib.lanbin.top/
+      avatar: http://p.lanbin.top/i/2023/07/11/64acbc943d82b.png
+      descr: 一名初中生的日常生活日记~
+
+    - name: Leonus
+      link: https://blog.leonus.cn/
+      avatar: https://q1.qlogo.cn/g?b=qq&nk=990320751&s=5
+      descr: 进一寸有进一寸的欢喜。
+
+    - name: 探人间
+      link: https://www.hydsb0.com
+      avatar: https://bu.dusays.com/2023/07/10/64abbf448d530.jpg
+      descr: 努力吃上更贵的雪糕！
+      email: xyhghy@outlook.com
+
+    - name: Shine
+      link: https://blog.shineyu.cn/
+      avatar: https://blog.shineyu.cn/img/shineyu_avatar.webp
+      descr: 热爱生活点滴，分享时刻精彩。
+      siteshot: https://blog.shineyu.cn/img/website.webp   
+
+    - name: qxdn
+      link: https://qianxu.run
+      avatar: https://qianxu.run/images/avatar.jpg
+      descr: 蓬生麻中，不扶自直   
+
+    - name: 我是阿莨啊🌌
+      link: https://blog.figger.cn/links
+      avatar: https://kakarpic.oss-cn-beijing.aliyuncs.com/config/324e3dacb721f31a1bcb276d93fd3676.jpg
+      descr: 山高路远，与你同行。
+
+    - name: 小橙子
+      link: https://anorange.icu
+      avatar: https://anorange.icu/upload/headjpg.jpg
+      descr: 日落归山海，山海藏深意。
+
+    - name: 小志IT知识库
+      link: https://www.czfq99.cn
+      avatar: https://www.czfq99.cn/upload/2022/08/12.jpg
+      descr: 一个专注于安全领域的全栈博客
+
+    - name: 福福不服
+      link: https://ffbf.top
+      avatar: https://ffbf.top/upload/logo3.jpeg 
+      descr: 不服就是不服
+
+    - name: 九弦之屋
+      link: https://blog.sinzmise.top/
+      avatar: https://blog.sinzmise.top/img/avatar.png
+      descr: 随着风和光来的旅行者，欢迎来到九弦之屋
+      siteshot: https://image.thum.io/get/width/400/crop/800/allowJPG/wait/20/noanimate/https://blog.sinzmise.top/
+      theme_color: "#e66744"
+
+
+    - name: 小张同学
+      link: https://www.blog.xiaozhangstu.com/
+      avatar: https://www.images.xiaozhangstu.com/i/2023/07/15/64b2555630746.jpg
+      descr: 小张的进步记录
+      siteshot: http://www.images.xiaozhangstu.com/i/2023/07/23/64bcf0d7ad356.png
+
+    - name: 唯之为之
+      link: https://weizwz.com
+      avatar: https://weizwz.com/img/avatar/head.jpg
+      siteshot: https://weizwz.com/img/avatar/siteshot.png
+      descr: 时光笔墨
+      
+    - name: 满心
+      link: https://blog.lovelu.top/
+      avatar: https://bu.dusays.com/2023/01/29/63d5bf7fa0d2c.png
+      descr: 追求让人充实，分享让人快乐
+
+    - name: Baili Blog
+      avatar: https://baili-1254126104.cos.ap-guangzhou.myqcloud.com/blog/2023/01/148-148.jpg
+      link: https://baili.tax
+      descr: 一个源码资源教程分享博客。
+
+    - name: 小野
+      link: https://triis.top:46
+      avatar: https://triis.top:44/f/VOSq/%E5%A4%B4%E5%83%8F.png
+      descr: 小野的自在天地
+    
+    - name: 九弦之屋
+      link: https://blog.sinzmise.top/
+      avatar: https://blog.sinzmise.top/img/avatar.png
+      descr: 欢迎旅行者，来到这个平凡但又记载了许多故事的小屋
+      siteshot: https://image.thum.io/get/width/400/crop/800/allowJPG/wait/20/noanimate/https://blog.sinzmise.top/
+      theme_color: "#e66744"
+    
+    - name: 洛屿的小站
+      descr: 嗨，靓仔，今天也要有个好心情哦
+      link: https://www.drluo.top/
+      avatar: https://cravatar.cn/avatar/6fa57e21db3ba5961f18a8ae75d0a081?s=200&r=g&d=retro
+
+    - name: 雨霁
+      link: https://blog.yangyj.top
+      avatar: https://blog.yangyj.top/img/favicon.png
+      descr: ‘云销雨霁,彩彻区明’

@@ -1,0 +1,135 @@
+- class_name: 关于页
+  subtitle: 无人了解你的灵魂．✨
+  avatarImg: https://pic.imgdb.cn/item/65708f75c458853aefa8c951.jpg
+  avatarSkills:
+    left:
+      - 🤖️ 数码科技爱好者
+      - 🔍 分享与热心帮助
+      - 🏠 智能家居小能手
+      - 🔨 设计开发一条龙
+    right:
+      - 专修交互与设计 🤝
+      - 脚踏实地行动派 🏃
+      - 团队小组发动机 🧱
+      - 壮汉人狠话不多 💢
+  name: 杨越
+  description: 是一名 学生、独立开发者、博主
+  aboutsiteTips:
+    tips: 追求
+    title1: 源于
+    title2: 热爱而去 感受
+    word:
+      - 学习
+      - 生活
+      - 程序
+      - 体验
+  helloAbout: Hello there!
+  skillsTips:
+    tips: 技能
+    title: 开启创造力
+  careers:
+    tips: 生涯
+    title: 无限进步
+    list:
+      - desc: EDU,计算机网络技术
+        color: "#357ef5"
+      - desc: EDU,计算机网络技术
+        color: "#357ef5"
+      - desc: EDU,计算机网络技术
+        color: "#357ef5"
+    img: https://bu.dusays.com/2023/04/21/644287166329b.png
+  statistic:
+    link: /archives
+    text: 文章隧道
+    cover: https://bu.dusays.com/2023/05/01/644f4b037b930.jpg
+  map:
+    title: 我现在住在
+    StrengthenTitle: 中国，江苏省
+    background: https://pic.imgdb.cn/item/654eed58c458853aef6aa3c3.png
+    backgroundDark: hhttps://pic.imgdb.cn/item/654eecf3c458853aef698f26.png
+  selfInfo:
+    selfInfoTips1: 生于
+    selfInfoContentYear: 2004
+    selfInfoTips2: 苏州高博软件技术职业学院
+    selfInfoContent2: 计算机网络技术
+    selfInfoTips3: 现在职业
+    selfInfoContent3: 大二学生👨‍🎓
+  personalities:
+    author_name: 执政官
+    personality_type: ENFP-T
+    photo_url: https://pic.imgdb.cn/item/654eecf3c458853aef698f26.png
+    personality_img: https://pic.imgdb.cn/item/654eeeeac458853aef6fb7e6.png
+    name_url: https://www.16personalities.com/ch/enfp-%E4%BA%BA%E6%A0%BC?utm_source=results-turbulent-campaigner&utm_medium=email&utm_campaign=ch&utm_content=type-personality-image-0
+  maxim:
+    maxim_tips: 座右铭
+    maxim_top: “后悔”是在欺负以前的自己.
+    maxim_bottom: 无人了解你的灵魂．
+  buff:
+    buff_tips: 特长
+    buff_top: 脑回路新奇的 酸菜鱼
+    buff_bottom: Kpop指数 MAX
+  game:
+    game_tips: 爱好听歌
+    game_title: 旋律说唱、kpop
+    game_uid: "我的歌单"
+    game_bg: https://pic.imgdb.cn/item/654eefb7c458853aef71db11.png
+  comic:
+    comic_tips: 爱好番剧
+    comic_title: 追番
+    comic_list:
+      - name: 狐妖小红娘
+        href: https://www.bilibili.com/bangumi/media/md2543/?spm_id_from=666.25.b_6d656469615f6d6f64756c65.1
+        cover: https://pic.imgdb.cn/item/654ef0b0c458853aef7477ad.webp
+      - name: 咒术回战
+        href: https://www.bilibili.com/bangumi/media/md28229899/?spm_id_from=666.25.b_6d656469615f6d6f64756c65.1
+        cover: https://bu.dusays.com/2023/05/24/646db4398832e.webp
+      - name: 紫罗兰永恒花园
+        href: https://www.bilibili.com/bangumi/media/md8892/?spm_id_from=666.25.b_6d656469615f6d6f64756c65.1
+        cover: https://bu.dusays.com/2023/05/24/646db43983d99.webp
+      - name: 鬼灭之刃
+        href: https://www.bilibili.com/bangumi/media/md22718131/?spm_id_from=666.25.b_6d656469615f6d6f64756c65.1
+        cover: https://bu.dusays.com/2023/05/24/646db439856a0.webp
+      - name: 百妖谱
+        href: https://www.bilibili.com/bangumi/media/md4313762/?spm_id_from=666.25.b_6d656469615f6d6f64756c65.1
+        cover: https://pic.imgdb.cn/item/654ef073c458853aef73cd0f.webp
+  like:
+    like_tips: 关注偏好
+    like_title: 数码科技
+    like_bg: https://bu.dusays.com/2022/12/06/638f5f05ce1f7.jpg
+    like_bottom: 手机、电脑软硬件
+  music:
+    music_tips: 音乐偏好
+    music_title: 旋律说唱、kpop、华语流行
+    music_bg: https://pic.imgdb.cn/item/654ef10fc458853aef75f409.webp
+    music_link: /music
+  reward_list:
+  #  - name: 海阔蓝
+  #    amount: 8.8
+  #    datatime: 2023-03-28
+  #  - name: LK66
+  #    amount: 66.6
+  #    datatime: 2023-03-24
+  #  - name: 张时貳
+  #    amount: 6.6
+  #    datatime: 2023-01-22
+  #  - name: ZeroAf
+  #    amount: 9.9
+  #    datatime: 2022-12-14
+  #  - name: LuckyWangXi
+  #    amount: 6.6
+  #    datatime: 2022-12-14
+  #  - name: 刀中日月长
+  #    amount: 10
+  #    datatime: 2022-11-16
+  #  - name: 鹿啵包
+  #    amount: 10
+  #    datatime: 2022-11-08
+  #  - name: 疾速k
+  #    amount: 50
+  #    datatime: 2022-09-20
+  #  - name: 伴舟先生大霖子
+  #    amount: 4.03
+  #    datatime: 2022-10-27
+  #    suffix: 贝壳
+  #  - name: Magica_0x0
+  #    amount: 3.36

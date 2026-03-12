@@ -1,0 +1,32 @@
+- title: 即刻短文
+  subTitle: 阳小楊的日常生活。
+  tips: 随时随地，分享生活
+  buttonText: 关于我
+  buttonLink: /about/
+  limit: 30
+  home_essay: true
+  top_background: https://pic.imgdb.cn/item/654fd7e6c458853aefa5a066.jpg
+  essay_list:
+    - content: 马上要期末考试了，华为路由器还有好多不熟，感觉要GG了。不过，应该没什么大问题，我平时分蛮高的。希望能过个好年吧。
+      date: 2023/12/8
+    - content: “后悔”实在欺负以前的自己
+      date: 2023/11/11
+    - content: 安知鱼主题指南
+      date: 2023/09/09
+      video:
+        - https://player.bilibili.com/player.html?aid=226886152&bvid=BV1Ch41137tR&cid=1081639816&p=1&autoplay=0
+    - content: 好耶，马上就可以放假回家了！好想家里的好吃的😋！才不是想捏妹妹的脸了
+      date: 2022/12/06
+    - content: 全局音乐的动画也处理好了, nice!
+      date: 2022/11/13
+    - content: 把页脚, 首页顶部全都魔改到本地了, 方便后续魔改, 音乐也改成胶囊的样式了, 其实还是想让胶囊可拖拽, 不可点击改变歌词位置的, 但是弄了半天都没弄好就放弃了
+      date: 2022/11/13
+    - content: ThreeJs API真多丫
+      date: 2022/10/19
+    - content: 歌曲推荐
+      date: 2022/09/25
+      aplayer:
+        server: tencent
+        id: 001FGQba3i10mw
+    - content: 做了一个噩梦, 梦到从楼顶坠下去了。😷
+      date: 2022/09/24
